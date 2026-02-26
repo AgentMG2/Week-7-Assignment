@@ -3,4 +3,4 @@
 This repository contains the Week 7 notebook submission.
 
 ## Files
-- Week 7.ipynb
+- week7_assignment.ipynb
